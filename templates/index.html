@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="relative overflow-hidden pt-10 pb-32 lg:pt-5 lg:pb-48">
+    <!-- Background Decoration -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-indigo-100 rounded-full blur-[120px] opacity-60"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-blue-100 rounded-full blur-[120px] opacity-60"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+            <div class="lg:col-span-6 text-center lg:text-left">
+                <h1 class="text-2xl lg:text-4xl  tracking-tight text-slate-900 leading-tight mb-6">
+                    Manage Your <span class="text-indigo-600">Educational Journey</span> Seamlessly
+                </h1>
+                <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    A comprehensive portal for students to manage admissions, track progress, and access academic details with ease. Start your application today.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="{{ url_for('portal_form') }}" class="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-indigo-600 rounded-xl hover:bg-indigo-700 transition-all shadow-xl shadow-indigo-200 hover:-translate-y-1">
+                        Get Started
+                        <i class="fas fa-arrow-right ml-3 text-sm"></i>
+                    </a>
+                    <a href="#features" class="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-slate-700 bg-white border border-slate-200 rounded-xl hover:bg-slate-50 transition-all">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-6 mt-16 lg:mt-0 relative">
+                <div class="relative">
+                    <img src="https://illustrations.popsy.co/white/studying.svg" 
+                         alt="Classroom Illustration" 
+                         class="relative w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-slate-900">Why Use EduPortal?</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Fast Application</h3>
+                <p class="text-slate-600">Apply for admission in minutes with our streamlined digital form.</p>
+            </div>
+            <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Secure Profile</h3>
+                <p class="text-slate-600">Your personal and academic data is protected with industry-standard security.</p>
+            </div>
+            <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-6">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Status Tracking</h3>
+                <p class="text-slate-600">Monitor your admission status in real-time from your dashboard.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
